@@ -1,0 +1,1001 @@
+id_pedido,data_pedido,categoria,valor_pedido,cupom,pagamento,avaliacao,tempo_entrega
+1,2025-01-01,Beleza,142.47,Não,Boleto,3,22.7
+2,2025-01-02,Casa,201.8,Não,Cartão de crédito,4,32.8
+3,2025-01-03,Alimentos,78.65,Sim,Cartão de crédito,3,23.0
+4,2025-01-04,Casa,175.65,Sim,Boleto,5,25.7
+5,2025-01-05,Casa,310.31,Não,Cartão de crédito,4,29.4
+6,2025-01-06,Roupas,95.8,Não,Boleto,5,38.7
+7,2025-01-07,Alimentos,67.76,Não,Pix,3,26.3
+8,2025-01-08,Alimentos,123.32,Sim,Boleto,5,27.0
+9,2025-01-09,Alimentos,137.94,Não,Pix,5,44.8
+10,2025-01-10,Casa,244.11,Não,Cartão de crédito,4,29.2
+11,2025-01-11,Beleza,120.84,Não,Boleto,5,24.9
+12,2025-01-12,Alimentos,101.43,Não,Cartão de crédito,4,36.2
+13,2025-01-13,Casa,66.59,Sim,Boleto,2,29.6
+14,2025-01-14,Roupas,38.72,Não,Pix,4,18.9
+15,2025-01-15,Beleza,53.31,Sim,Pix,5,38.3
+16,2025-01-16,Roupas,53.08,Não,Boleto,4,24.0
+17,2025-01-17,Beleza,113.24,Não,Pix,3,30.3
+18,2025-01-18,Casa,44.41,Sim,Cartão de crédito,4,29.5
+19,2025-01-19,Eletrônicos,128.95,Não,Cartão de crédito,3,31.8
+20,2025-01-20,Beleza,348.45,Sim,Cartão de débito,4,12.5
+21,2025-01-21,Roupas,248.09,Não,Pix,4,27.3
+22,2025-01-22,Casa,112.56,Não,Cartão de crédito,5,39.0
+23,2025-01-23,Beleza,473.14,Sim,Boleto,3,40.1
+24,2025-01-24,Eletrônicos,138.23,Sim,Pix,4,22.1
+25,2025-01-25,Eletrônicos,150.17,Não,Cartão de crédito,3,37.4
+26,2025-01-26,Alimentos,121.89,Sim,Pix,3,23.9
+27,2025-01-27,Alimentos,130.68,Não,Boleto,5,27.0
+28,2025-01-28,Roupas,93.7,Não,Cartão de crédito,5,27.4
+29,2025-01-29,Beleza,113.58,Não,Cartão de débito,4,30.9
+30,2025-01-30,Beleza,297.69,Sim,Cartão de débito,5,38.0
+31,2025-01-31,Alimentos,263.15,Não,Pix,5,32.1
+32,2025-02-01,Beleza,25.58,Não,Boleto,5,29.0
+33,2025-02-02,Beleza,48.27,Sim,Cartão de crédito,3,37.7
+34,2025-02-03,Eletrônicos,79.37,Não,Boleto,5,23.6
+35,2025-02-04,Alimentos,225.25,Não,Cartão de crédito,4,29.4
+36,2025-02-05,Casa,266.43,Não,Pix,3,38.0
+37,2025-02-06,Alimentos,201.36,Sim,Cartão de crédito,2,34.2
+38,2025-02-07,Casa,60.76,Não,Boleto,4,26.3
+39,2025-02-08,Eletrônicos,94.93,Sim,Boleto,2,17.9
+40,2025-02-09,Roupas,177.41,Sim,Pix,3,32.5
+41,2025-02-10,Beleza,114.66,Não,Boleto,3,17.4
+42,2025-02-11,Eletrônicos,105.01,Não,Cartão de crédito,5,28.3
+43,2025-02-12,Beleza,105.98,Sim,Pix,5,39.4
+44,2025-02-13,Roupas,252.16,Sim,Cartão de crédito,3,34.8
+45,2025-02-14,Roupas,187.86,Sim,Boleto,5,13.8
+46,2025-02-15,Eletrônicos,109.62,Sim,Pix,5,31.6
+47,2025-02-16,Roupas,161.77,Sim,Cartão de crédito,5,27.4
+48,2025-02-17,Casa,55.05,Sim,Boleto,2,19.8
+49,2025-02-18,Roupas,95.05,Não,Boleto,4,32.7
+50,2025-02-19,Beleza,238.63,Não,Cartão de débito,5,26.1
+51,2025-02-20,Beleza,42.34,Não,Boleto,4,26.1
+52,2025-02-21,Beleza,189.19,Não,Cartão de crédito,3,31.0
+53,2025-02-22,Beleza,25.35,Sim,Pix,4,25.0
+54,2025-02-23,Casa,325.35,Não,Cartão de débito,4,30.8
+55,2025-02-24,Alimentos,93.61,Não,Boleto,4,25.3
+56,2025-02-25,Eletrônicos,168.65,Não,Boleto,2,25.7
+57,2025-02-26,Beleza,142.88,Não,Boleto,3,37.9
+58,2025-02-27,Roupas,145.99,Não,Cartão de crédito,5,38.8
+59,2025-02-28,Beleza,160.08,Não,Cartão de débito,5,16.3
+60,2025-03-01,Roupas,36.77,Sim,Cartão de crédito,2,36.0
+61,2025-03-02,Roupas,147.78,Não,Cartão de débito,5,41.2
+62,2025-03-03,Beleza,118.87,Não,Pix,3,42.5
+63,2025-03-04,Casa,93.94,Não,Cartão de crédito,4,34.2
+64,2025-03-05,Roupas,79.35,Não,Cartão de crédito,5,21.5
+65,2025-03-06,Roupas,149.97,Sim,Pix,5,35.0
+66,2025-03-07,Beleza,68.34,Sim,Cartão de débito,5,23.0
+67,2025-03-08,Roupas,236.25,Não,Boleto,3,27.3
+68,2025-03-09,Roupas,175.76,Não,Pix,5,33.1
+69,2025-03-10,Beleza,155.35,Não,Boleto,2,23.6
+70,2025-03-11,Beleza,230.74,Sim,Boleto,5,20.8
+71,2025-03-12,Eletrônicos,32.43,Sim,Pix,5,33.7
+72,2025-03-13,Casa,53.77,Não,Cartão de débito,4,44.9
+73,2025-03-14,Casa,180.22,Não,Boleto,3,39.9
+74,2025-03-15,Roupas,82.42,Não,Pix,5,35.7
+75,2025-03-16,Casa,89.38,Não,Cartão de crédito,3,37.8
+76,2025-03-17,Roupas,48.3,Não,Cartão de crédito,2,35.1
+77,2025-03-18,Eletrônicos,68.47,Sim,Cartão de crédito,5,33.6
+78,2025-03-19,Beleza,239.19,Não,Pix,4,37.2
+79,2025-03-20,Beleza,177.8,Não,Cartão de crédito,5,19.1
+80,2025-03-21,Beleza,149.0,Não,Boleto,4,31.6
+81,2025-03-22,Casa,91.64,Não,Cartão de crédito,3,29.4
+82,2025-03-23,Eletrônicos,143.55,Não,Cartão de crédito,5,30.6
+83,2025-03-24,Casa,250.91,Sim,Boleto,4,26.3
+84,2025-03-25,Casa,83.77,Não,Cartão de crédito,3,34.2
+85,2025-03-26,Eletrônicos,130.5,Sim,Boleto,5,23.5
+86,2025-03-27,Eletrônicos,336.48,Não,Cartão de crédito,4,25.7
+87,2025-03-28,Eletrônicos,199.87,Sim,Boleto,4,24.8
+88,2025-03-29,Eletrônicos,92.48,Sim,Cartão de crédito,4,36.9
+89,2025-03-30,Beleza,190.82,Não,Boleto,5,29.9
+90,2025-03-31,Alimentos,41.83,Sim,Pix,5,26.3
+91,2025-04-01,Alimentos,127.35,Não,Boleto,5,27.0
+92,2025-04-02,Eletrônicos,190.7,Não,Cartão de crédito,2,30.0
+93,2025-04-03,Alimentos,166.85,Sim,Cartão de crédito,5,43.0
+94,2025-04-04,Alimentos,189.66,Não,Cartão de débito,4,20.1
+95,2025-04-05,Eletrônicos,213.67,Não,Boleto,4,35.4
+96,2025-04-06,Alimentos,174.45,Não,Pix,4,33.8
+97,2025-04-07,Casa,171.58,Sim,Boleto,5,22.9
+98,2025-04-08,Roupas,151.02,Sim,Boleto,5,41.7
+99,2025-04-09,Roupas,63.11,Sim,Pix,2,34.3
+100,2025-04-10,Eletrônicos,239.13,Sim,Boleto,4,25.9
+101,2025-04-11,Beleza,130.13,Sim,Pix,5,15.1
+102,2025-04-12,Eletrônicos,197.08,Não,Pix,1,31.8
+103,2025-04-13,Beleza,225.55,Não,Boleto,5,29.6
+104,2025-04-14,Roupas,95.48,Não,Boleto,4,21.8
+105,2025-04-15,Eletrônicos,100.91,Não,Cartão de crédito,4,21.7
+106,2025-04-16,Casa,109.65,Sim,Cartão de crédito,3,36.9
+107,2025-04-17,Alimentos,264.39,Sim,Cartão de débito,3,14.4
+108,2025-04-18,Beleza,72.82,Sim,Cartão de débito,5,32.5
+109,2025-04-19,Alimentos,289.81,Sim,Boleto,3,28.5
+110,2025-04-20,Alimentos,150.03,Não,Pix,5,34.0
+111,2025-04-21,Eletrônicos,156.35,Não,Cartão de débito,4,27.6
+112,2025-04-22,Alimentos,219.96,Sim,Boleto,2,32.3
+113,2025-04-23,Casa,140.17,Sim,Cartão de débito,1,24.1
+114,2025-04-24,Alimentos,240.62,Não,Pix,4,29.6
+115,2025-04-25,Eletrônicos,95.4,Não,Boleto,5,33.9
+116,2025-04-26,Casa,284.68,Sim,Pix,4,31.2
+117,2025-04-27,Roupas,100.17,Não,Boleto,4,33.0
+118,2025-04-28,Alimentos,290.69,Não,Cartão de débito,3,22.6
+119,2025-04-29,Eletrônicos,101.88,Sim,Cartão de crédito,4,25.3
+120,2025-04-30,Roupas,111.62,Sim,Cartão de débito,4,25.4
+121,2025-05-01,Roupas,67.0,Não,Cartão de débito,5,27.8
+122,2025-05-02,Beleza,79.95,Não,Cartão de crédito,4,40.9
+123,2025-05-03,Casa,130.52,Não,Cartão de crédito,4,27.2
+124,2025-05-04,Alimentos,153.39,Sim,Boleto,2,20.9
+125,2025-05-05,Eletrônicos,230.93,Sim,Boleto,5,34.3
+126,2025-05-06,Beleza,116.61,Não,Pix,3,40.8
+127,2025-05-07,Casa,61.07,Não,Pix,2,19.9
+128,2025-05-08,Beleza,167.06,Sim,Cartão de débito,4,45.8
+129,2025-05-09,Casa,147.39,Não,Cartão de crédito,4,33.3
+130,2025-05-10,Casa,177.72,Não,Pix,4,38.3
+131,2025-05-11,Alimentos,87.75,Não,Cartão de débito,4,41.7
+132,2025-05-12,Casa,94.51,Não,Cartão de crédito,5,37.8
+133,2025-05-13,Beleza,87.77,Não,Boleto,3,29.1
+134,2025-05-14,Casa,255.89,Não,Cartão de débito,5,39.7
+135,2025-05-15,Alimentos,286.2,Não,Boleto,4,32.0
+136,2025-05-16,Alimentos,91.95,Sim,Pix,4,38.7
+137,2025-05-17,Beleza,93.14,Não,Pix,4,39.6
+138,2025-05-18,Roupas,191.98,Sim,Cartão de crédito,3,21.3
+139,2025-05-19,Roupas,303.8,Não,Cartão de débito,5,36.4
+140,2025-05-20,Casa,340.29,Sim,Boleto,4,28.5
+141,2025-05-21,Eletrônicos,89.3,Sim,Cartão de crédito,3,31.1
+142,2025-05-22,Casa,104.12,Sim,Pix,4,31.0
+143,2025-05-23,Beleza,158.06,Sim,Pix,5,30.7
+144,2025-05-24,Beleza,162.55,Não,Cartão de débito,4,42.2
+145,2025-05-25,Beleza,119.4,Não,Boleto,5,19.1
+146,2025-05-26,Beleza,78.2,Não,Cartão de débito,3,16.2
+147,2025-05-27,Beleza,130.65,Sim,Boleto,2,14.5
+148,2025-05-28,Alimentos,340.09,Sim,Boleto,3,38.6
+149,2025-05-29,Roupas,95.38,Sim,Cartão de débito,4,23.8
+150,2025-05-30,Beleza,152.45,Sim,Cartão de crédito,3,31.1
+151,2025-05-31,Eletrônicos,464.38,Não,Cartão de débito,1,29.1
+152,2025-06-01,Eletrônicos,94.52,Sim,Cartão de débito,5,22.9
+153,2025-06-02,Eletrônicos,197.12,Sim,Pix,5,36.8
+154,2025-06-03,Eletrônicos,348.1,Sim,Pix,5,29.0
+155,2025-06-04,Alimentos,187.61,Sim,Cartão de débito,3,28.1
+156,2025-06-05,Eletrônicos,245.89,Não,Cartão de débito,2,31.9
+157,2025-06-06,Beleza,212.17,Não,Pix,2,35.8
+158,2025-06-07,Casa,179.19,Sim,Boleto,5,22.3
+159,2025-06-08,Eletrônicos,281.02,Sim,Cartão de débito,5,37.0
+160,2025-06-09,Alimentos,193.62,Sim,Cartão de crédito,4,41.6
+161,2025-06-10,Alimentos,120.15,Sim,Cartão de crédito,2,18.6
+162,2025-06-11,Eletrônicos,145.67,Sim,Cartão de crédito,4,32.2
+163,2025-06-12,Casa,165.76,Não,Cartão de débito,3,27.6
+164,2025-06-13,Eletrônicos,103.73,Não,Boleto,4,35.6
+165,2025-06-14,Alimentos,149.55,Não,Boleto,4,20.3
+166,2025-06-15,Roupas,137.16,Não,Pix,5,43.0
+167,2025-06-16,Beleza,193.29,Não,Cartão de débito,2,17.1
+168,2025-06-17,Alimentos,399.44,Não,Boleto,1,28.0
+169,2025-06-18,Eletrônicos,154.75,Não,Cartão de débito,5,33.5
+170,2025-06-19,Beleza,308.06,Não,Pix,3,24.5
+171,2025-06-20,Eletrônicos,189.38,Sim,Pix,2,23.3
+172,2025-06-21,Eletrônicos,149.16,Não,Pix,3,31.8
+173,2025-06-22,Roupas,100.1,Não,Cartão de crédito,1,30.6
+174,2025-06-23,Beleza,149.82,Não,Cartão de débito,4,30.0
+175,2025-06-24,Beleza,144.49,Não,Pix,5,36.9
+176,2025-06-25,Roupas,83.95,Não,Cartão de débito,3,26.8
+177,2025-06-26,Alimentos,92.71,Sim,Cartão de crédito,4,32.6
+178,2025-06-27,Eletrônicos,166.56,Não,Cartão de crédito,4,25.9
+179,2025-06-28,Casa,306.36,Sim,Pix,4,23.2
+180,2025-06-29,Eletrônicos,128.04,Sim,Pix,5,27.7
+181,2025-06-30,Eletrônicos,46.61,Sim,Boleto,5,26.0
+182,2025-07-01,Alimentos,22.33,Não,Cartão de débito,1,26.4
+183,2025-07-02,Eletrônicos,66.12,Sim,Pix,5,39.3
+184,2025-07-03,Roupas,199.94,Sim,Boleto,4,28.0
+185,2025-07-04,Roupas,53.74,Não,Cartão de débito,5,24.7
+186,2025-07-05,Beleza,218.01,Sim,Pix,4,30.2
+187,2025-07-06,Casa,193.78,Não,Boleto,5,30.8
+188,2025-07-07,Eletrônicos,125.4,Não,Boleto,5,20.5
+189,2025-07-08,Eletrônicos,84.44,Sim,Cartão de débito,3,27.6
+190,2025-07-09,Alimentos,114.59,Não,Boleto,4,27.3
+191,2025-07-10,Roupas,164.19,Sim,Cartão de débito,5,28.6
+192,2025-07-11,Casa,55.03,Não,Cartão de débito,5,35.8
+193,2025-07-12,Beleza,289.37,Não,Cartão de débito,2,31.1
+194,2025-07-13,Roupas,163.32,Não,Cartão de crédito,5,39.8
+195,2025-07-14,Beleza,174.21,Não,Boleto,3,29.9
+196,2025-07-15,Alimentos,193.0,Sim,Cartão de débito,1,44.2
+197,2025-07-16,Alimentos,273.97,Sim,Pix,4,26.3
+198,2025-07-17,Eletrônicos,150.03,Não,Cartão de crédito,3,23.8
+199,2025-07-18,Casa,200.01,Não,Cartão de crédito,5,34.4
+200,2025-07-19,Beleza,85.38,Não,Boleto,3,40.9
+201,2025-07-20,Roupas,341.06,Não,Cartão de débito,5,19.0
+202,2025-07-21,Alimentos,144.07,Não,Boleto,1,28.4
+203,2025-07-22,Eletrônicos,85.1,Não,Cartão de crédito,3,25.1
+204,2025-07-23,Eletrônicos,100.12,Sim,Cartão de débito,3,31.1
+205,2025-07-24,Beleza,30.91,Não,Pix,3,30.1
+206,2025-07-25,Alimentos,99.71,Não,Cartão de débito,2,40.8
+207,2025-07-26,Casa,17.19,Sim,Cartão de crédito,3,29.1
+208,2025-07-27,Alimentos,208.34,Não,Pix,4,41.0
+209,2025-07-28,Beleza,171.18,Não,Cartão de débito,3,27.5
+210,2025-07-29,Beleza,68.94,Não,Pix,4,37.4
+211,2025-07-30,Alimentos,129.48,Sim,Pix,4,31.8
+212,2025-07-31,Beleza,133.04,Sim,Cartão de crédito,5,43.8
+213,2025-08-01,Alimentos,59.35,Não,Pix,5,18.2
+214,2025-08-02,Roupas,116.09,Não,Boleto,4,20.7
+215,2025-08-03,Alimentos,135.54,Sim,Cartão de crédito,3,44.7
+216,2025-08-04,Alimentos,114.15,Sim,Boleto,2,24.1
+217,2025-08-05,Beleza,85.04,Não,Pix,5,24.6
+218,2025-08-06,Beleza,67.13,Sim,Boleto,2,23.0
+219,2025-08-07,Eletrônicos,111.67,Não,Cartão de débito,3,39.2
+220,2025-08-08,Eletrônicos,91.92,Não,Pix,3,20.0
+221,2025-08-09,Roupas,185.76,Sim,Cartão de débito,3,30.2
+222,2025-08-10,Eletrônicos,283.33,Não,Boleto,3,27.9
+223,2025-08-11,Alimentos,223.97,Sim,Cartão de débito,5,38.3
+224,2025-08-12,Beleza,138.26,Sim,Pix,2,25.5
+225,2025-08-13,Eletrônicos,87.18,Não,Cartão de débito,4,33.3
+226,2025-08-14,Eletrônicos,220.6,Não,Boleto,2,20.6
+227,2025-08-15,Roupas,192.21,Não,Boleto,2,48.2
+228,2025-08-16,Roupas,272.42,Não,Boleto,5,28.1
+229,2025-08-17,Alimentos,150.13,Sim,Pix,3,30.1
+230,2025-08-18,Beleza,331.23,Sim,Boleto,5,43.2
+231,2025-08-19,Roupas,150.15,Sim,Pix,4,25.3
+232,2025-08-20,Eletrônicos,86.9,Sim,Cartão de débito,2,43.3
+233,2025-08-21,Beleza,97.6,Sim,Boleto,5,26.7
+234,2025-08-22,Beleza,180.74,Sim,Cartão de débito,3,35.4
+235,2025-08-23,Eletrônicos,91.76,Não,Cartão de crédito,5,25.4
+236,2025-08-24,Roupas,329.97,Não,Cartão de débito,3,19.2
+237,2025-08-25,Eletrônicos,172.23,Não,Cartão de crédito,5,33.3
+238,2025-08-26,Beleza,136.46,Não,Cartão de débito,1,35.1
+239,2025-08-27,Casa,143.38,Sim,Pix,4,19.5
+240,2025-08-28,Casa,113.4,Sim,Cartão de débito,5,27.5
+241,2025-08-29,Alimentos,38.23,Não,Pix,5,39.6
+242,2025-08-30,Eletrônicos,97.64,Não,Pix,5,34.8
+243,2025-08-31,Eletrônicos,307.56,Sim,Boleto,5,26.8
+244,2025-09-01,Alimentos,152.51,Não,Pix,5,25.2
+245,2025-09-02,Alimentos,238.4,Não,Cartão de crédito,3,45.6
+246,2025-09-03,Alimentos,242.22,Não,Boleto,3,18.4
+247,2025-09-04,Beleza,130.21,Sim,Boleto,3,29.5
+248,2025-09-05,Eletrônicos,194.0,Não,Cartão de débito,4,18.3
+249,2025-09-06,Beleza,41.6,Não,Pix,4,40.5
+250,2025-09-07,Alimentos,293.88,Não,Pix,4,29.9
+251,2025-09-08,Eletrônicos,280.74,Não,Cartão de crédito,3,31.4
+252,2025-09-09,Beleza,177.88,Não,Cartão de débito,4,52.2
+253,2025-09-10,Beleza,155.77,Não,Cartão de débito,3,25.3
+254,2025-09-11,Alimentos,131.26,Sim,Boleto,3,44.0
+255,2025-09-12,Eletrônicos,253.84,Não,Boleto,4,26.9
+256,2025-09-13,Alimentos,206.79,Não,Boleto,5,28.1
+257,2025-09-14,Eletrônicos,9.78,Não,Cartão de crédito,5,51.1
+258,2025-09-15,Casa,105.88,Sim,Cartão de crédito,4,28.7
+259,2025-09-16,Roupas,61.22,Sim,Boleto,3,19.0
+260,2025-09-17,Roupas,53.1,Não,Cartão de débito,4,32.3
+261,2025-09-18,Roupas,252.35,Não,Cartão de crédito,2,28.6
+262,2025-09-19,Alimentos,129.54,Não,Cartão de débito,4,32.9
+263,2025-09-20,Casa,176.2,Não,Cartão de débito,4,28.9
+264,2025-09-21,Eletrônicos,139.7,Não,Pix,1,47.7
+265,2025-09-22,Beleza,53.62,Não,Boleto,3,34.5
+266,2025-09-23,Eletrônicos,42.34,Não,Pix,5,21.4
+267,2025-09-24,Beleza,101.34,Não,Boleto,5,31.0
+268,2025-09-25,Eletrônicos,106.84,Não,Boleto,4,23.6
+269,2025-09-26,Casa,106.8,Sim,Cartão de débito,1,28.0
+270,2025-09-27,Beleza,108.76,Não,Boleto,3,22.7
+271,2025-09-28,Alimentos,384.94,Não,Cartão de débito,4,46.9
+272,2025-09-29,Eletrônicos,236.39,Sim,Cartão de débito,5,24.5
+273,2025-09-30,Eletrônicos,153.8,Sim,Boleto,2,35.5
+274,2025-10-01,Beleza,127.57,Sim,Cartão de débito,5,27.4
+275,2025-10-02,Alimentos,130.32,Sim,Cartão de débito,2,20.7
+276,2025-10-03,Alimentos,202.55,Sim,Cartão de débito,5,31.6
+277,2025-10-04,Casa,126.85,Não,Cartão de crédito,4,33.2
+278,2025-10-05,Alimentos,223.02,Não,Cartão de débito,5,34.5
+279,2025-10-06,Alimentos,163.67,Não,Cartão de crédito,3,9.0
+280,2025-10-07,Alimentos,386.87,Sim,Cartão de crédito,4,20.1
+281,2025-10-08,Roupas,122.26,Sim,Cartão de débito,3,37.7
+282,2025-10-09,Casa,245.83,Não,Cartão de débito,2,22.6
+283,2025-10-10,Eletrônicos,65.17,Sim,Cartão de crédito,5,31.6
+284,2025-10-11,Beleza,88.61,Não,Cartão de crédito,5,19.9
+285,2025-10-12,Eletrônicos,358.62,Não,Cartão de débito,5,35.9
+286,2025-10-13,Casa,217.74,Não,Cartão de débito,4,37.5
+287,2025-10-14,Beleza,178.04,Sim,Boleto,5,35.9
+288,2025-10-15,Casa,441.59,Não,Cartão de crédito,2,38.3
+289,2025-10-16,Alimentos,128.68,Sim,Cartão de crédito,3,42.5
+290,2025-10-17,Beleza,245.5,Não,Boleto,3,20.6
+291,2025-10-18,Alimentos,255.63,Não,Cartão de crédito,4,23.7
+292,2025-10-19,Eletrônicos,316.11,Sim,Pix,4,37.2
+293,2025-10-20,Eletrônicos,59.93,Sim,Cartão de crédito,2,39.0
+294,2025-10-21,Beleza,128.16,Sim,Boleto,4,24.6
+295,2025-10-22,Beleza,162.02,Não,Pix,5,24.0
+296,2025-10-23,Casa,313.26,Sim,Cartão de débito,4,24.8
+297,2025-10-24,Casa,173.9,Não,Boleto,2,17.2
+298,2025-10-25,Alimentos,255.94,Sim,Boleto,3,19.8
+299,2025-10-26,Beleza,56.12,Não,Cartão de débito,3,20.0
+300,2025-10-27,Eletrônicos,110.48,Não,Boleto,3,27.6
+301,2025-10-28,Casa,280.15,Não,Cartão de crédito,4,32.2
+302,2025-10-29,Casa,119.7,Não,Cartão de débito,4,33.5
+303,2025-10-30,Eletrônicos,134.61,Sim,Boleto,4,25.9
+304,2025-10-31,Casa,310.5,Sim,Cartão de débito,4,26.1
+305,2025-11-01,Alimentos,75.45,Não,Cartão de débito,5,31.0
+306,2025-11-02,Beleza,87.67,Sim,Cartão de débito,3,18.0
+307,2025-11-03,Eletrônicos,51.85,Não,Pix,4,37.7
+308,2025-11-04,Beleza,317.36,Sim,Boleto,5,40.3
+309,2025-11-05,Casa,233.95,Sim,Pix,3,25.0
+310,2025-11-06,Casa,230.63,Sim,Boleto,2,26.8
+311,2025-11-07,Eletrônicos,108.53,Não,Cartão de crédito,5,39.9
+312,2025-11-08,Alimentos,49.01,Sim,Cartão de crédito,3,29.0
+313,2025-11-09,Roupas,39.06,Não,Cartão de crédito,4,34.7
+314,2025-11-10,Eletrônicos,281.3,Sim,Boleto,1,29.3
+315,2025-11-11,Roupas,184.88,Não,Cartão de débito,4,42.5
+316,2025-11-12,Roupas,205.39,Sim,Cartão de débito,3,33.9
+317,2025-11-13,Alimentos,157.64,Não,Pix,2,34.4
+318,2025-11-14,Roupas,80.76,Não,Pix,4,34.5
+319,2025-11-15,Roupas,111.7,Sim,Cartão de crédito,3,25.6
+320,2025-11-16,Alimentos,67.81,Não,Pix,4,26.3
+321,2025-11-17,Roupas,62.0,Não,Boleto,2,36.2
+322,2025-11-18,Roupas,223.25,Não,Boleto,2,31.0
+323,2025-11-19,Roupas,41.82,Não,Pix,3,20.6
+324,2025-11-20,Eletrônicos,68.13,Sim,Pix,2,45.0
+325,2025-11-21,Eletrônicos,115.82,Não,Pix,5,37.8
+326,2025-11-22,Eletrônicos,142.12,Sim,Pix,1,30.3
+327,2025-11-23,Alimentos,51.38,Sim,Cartão de crédito,4,27.8
+328,2025-11-24,Casa,40.98,Não,Cartão de crédito,2,31.6
+329,2025-11-25,Roupas,172.63,Sim,Pix,3,34.1
+330,2025-11-26,Roupas,152.46,Não,Boleto,5,13.7
+331,2025-11-27,Alimentos,278.61,Não,Cartão de crédito,3,46.9
+332,2025-11-28,Roupas,143.57,Não,Boleto,5,23.7
+333,2025-11-29,Eletrônicos,182.79,Não,Cartão de débito,3,30.0
+334,2025-11-30,Casa,83.84,Sim,Boleto,5,30.3
+335,2025-12-01,Beleza,86.2,Sim,Pix,4,46.0
+336,2025-12-02,Roupas,55.38,Não,Cartão de débito,5,29.3
+337,2025-12-03,Eletrônicos,84.38,Sim,Cartão de crédito,4,42.7
+338,2025-12-04,Beleza,110.67,Sim,Cartão de crédito,4,33.3
+339,2025-12-05,Casa,263.36,Sim,Cartão de débito,3,22.3
+340,2025-12-06,Beleza,76.1,Não,Boleto,3,31.1
+341,2025-12-07,Eletrônicos,396.37,Não,Cartão de crédito,5,29.1
+342,2025-12-08,Beleza,192.06,Sim,Pix,3,21.3
+343,2025-12-09,Alimentos,170.05,Não,Cartão de débito,4,32.9
+344,2025-12-10,Beleza,136.94,Sim,Pix,5,30.2
+345,2025-12-11,Roupas,121.69,Sim,Cartão de débito,3,34.5
+346,2025-12-12,Roupas,92.8,Não,Cartão de crédito,5,31.5
+347,2025-12-13,Alimentos,49.85,Não,Boleto,5,24.8
+348,2025-12-14,Eletrônicos,77.89,Não,Cartão de débito,4,36.1
+349,2025-12-15,Roupas,316.94,Sim,Cartão de débito,5,25.0
+350,2025-12-16,Casa,185.4,Não,Pix,1,5.2
+351,2025-12-17,Roupas,315.38,Não,Cartão de crédito,3,31.0
+352,2025-12-18,Roupas,91.26,Não,Pix,4,25.6
+353,2025-12-19,Eletrônicos,66.46,Não,Cartão de crédito,3,33.1
+354,2025-12-20,Beleza,136.14,Não,Pix,5,46.0
+355,2025-12-21,Roupas,79.83,Não,Cartão de débito,5,46.2
+356,2025-12-22,Alimentos,153.35,Não,Pix,4,28.7
+357,2025-12-23,Beleza,42.37,Não,Boleto,3,23.4
+358,2025-12-24,Casa,27.81,Não,Cartão de crédito,5,34.7
+359,2025-12-25,Eletrônicos,166.27,Não,Cartão de crédito,4,27.0
+360,2025-12-26,Casa,321.83,Não,Cartão de débito,4,33.1
+361,2025-12-27,Beleza,170.56,Sim,Cartão de crédito,4,24.7
+362,2025-12-28,Beleza,184.31,Sim,Boleto,5,32.0
+363,2025-12-29,Beleza,139.64,Não,Pix,4,23.5
+364,2025-12-30,Casa,147.65,Não,Cartão de débito,5,39.5
+365,2025-12-31,Beleza,48.01,Não,Boleto,5,25.3
+366,2026-01-01,Casa,81.84,Sim,Cartão de crédito,3,35.3
+367,2026-01-02,Beleza,261.87,Não,Cartão de crédito,4,19.9
+368,2026-01-03,Alimentos,62.55,Sim,Boleto,5,36.2
+369,2026-01-04,Beleza,109.13,Não,Pix,4,22.3
+370,2026-01-05,Casa,258.93,Não,Pix,5,32.1
+371,2026-01-06,Roupas,145.24,Não,Cartão de débito,5,38.2
+372,2026-01-07,Beleza,149.64,Não,Cartão de crédito,4,28.4
+373,2026-01-08,Roupas,109.65,Não,Boleto,5,21.8
+374,2026-01-09,Alimentos,199.91,Não,Pix,5,34.0
+375,2026-01-10,Eletrônicos,227.7,Sim,Cartão de débito,5,23.3
+376,2026-01-11,Alimentos,78.9,Não,Cartão de crédito,4,26.8
+377,2026-01-12,Beleza,51.5,Não,Cartão de crédito,2,32.1
+378,2026-01-13,Roupas,32.58,Não,Cartão de débito,4,40.9
+379,2026-01-14,Roupas,179.26,Sim,Cartão de débito,4,30.2
+380,2026-01-15,Casa,167.64,Não,Pix,4,30.2
+381,2026-01-16,Roupas,458.04,Sim,Boleto,5,35.9
+382,2026-01-17,Casa,140.13,Não,Cartão de crédito,4,30.4
+383,2026-01-18,Eletrônicos,125.42,Não,Boleto,4,35.1
+384,2026-01-19,Beleza,156.38,Não,Cartão de crédito,3,38.6
+385,2026-01-20,Casa,161.36,Não,Cartão de crédito,5,27.4
+386,2026-01-21,Eletrônicos,119.55,Sim,Boleto,4,5.0
+387,2026-01-22,Roupas,80.66,Sim,Cartão de débito,3,23.5
+388,2026-01-23,Roupas,135.65,Não,Pix,3,39.7
+389,2026-01-24,Eletrônicos,132.59,Não,Cartão de crédito,5,29.7
+390,2026-01-25,Roupas,131.3,Sim,Cartão de débito,4,27.3
+391,2026-01-26,Eletrônicos,211.87,Não,Cartão de crédito,3,39.3
+392,2026-01-27,Casa,134.18,Não,Pix,5,29.2
+393,2026-01-28,Casa,52.34,Não,Cartão de crédito,5,13.3
+394,2026-01-29,Eletrônicos,89.5,Não,Pix,5,18.0
+395,2026-01-30,Casa,118.64,Sim,Pix,4,33.3
+396,2026-01-31,Casa,138.01,Sim,Cartão de crédito,4,29.5
+397,2026-02-01,Casa,181.43,Não,Cartão de crédito,5,41.6
+398,2026-02-02,Alimentos,138.67,Não,Pix,4,24.1
+399,2026-02-03,Beleza,28.34,Não,Cartão de débito,5,27.5
+400,2026-02-04,Roupas,56.94,Não,Boleto,3,22.9
+401,2026-02-05,Alimentos,188.56,Não,Pix,4,25.8
+402,2026-02-06,Casa,116.65,Não,Cartão de crédito,2,14.9
+403,2026-02-07,Eletrônicos,145.84,Não,Cartão de crédito,3,26.9
+404,2026-02-08,Casa,107.66,Não,Cartão de débito,1,29.6
+405,2026-02-09,Beleza,89.26,Não,Boleto,1,28.9
+406,2026-02-10,Casa,110.13,Sim,Pix,5,47.2
+407,2026-02-11,Eletrônicos,146.88,Não,Pix,3,44.7
+408,2026-02-12,Beleza,133.58,Sim,Boleto,4,24.0
+409,2026-02-13,Casa,226.86,Não,Pix,5,13.6
+410,2026-02-14,Beleza,45.13,Não,Boleto,4,29.2
+411,2026-02-15,Roupas,49.97,Não,Cartão de crédito,3,33.0
+412,2026-02-16,Roupas,115.81,Sim,Boleto,5,23.1
+413,2026-02-17,Casa,182.61,Sim,Pix,4,23.5
+414,2026-02-18,Beleza,205.42,Sim,Boleto,5,42.7
+415,2026-02-19,Eletrônicos,91.58,Não,Cartão de débito,5,27.9
+416,2026-02-20,Casa,13.94,Sim,Cartão de crédito,5,35.3
+417,2026-02-21,Roupas,93.52,Não,Cartão de crédito,4,22.6
+418,2026-02-22,Roupas,167.95,Não,Boleto,3,29.5
+419,2026-02-23,Casa,132.09,Não,Pix,4,27.3
+420,2026-02-24,Beleza,186.45,Não,Cartão de débito,2,24.6
+421,2026-02-25,Roupas,256.84,Sim,Cartão de crédito,5,39.2
+422,2026-02-26,Beleza,120.8,Não,Cartão de crédito,2,18.9
+423,2026-02-27,Roupas,100.32,Não,Pix,3,32.4
+424,2026-02-28,Roupas,73.35,Sim,Pix,5,27.2
+425,2026-03-01,Alimentos,49.76,Não,Cartão de débito,4,33.3
+426,2026-03-02,Roupas,40.22,Sim,Boleto,4,27.3
+427,2026-03-03,Eletrônicos,85.83,Não,Pix,4,36.9
+428,2026-03-04,Casa,237.54,Não,Boleto,5,22.5
+429,2026-03-05,Casa,196.7,Sim,Cartão de débito,3,39.3
+430,2026-03-06,Beleza,97.33,Não,Boleto,5,29.8
+431,2026-03-07,Roupas,398.43,Não,Cartão de crédito,2,19.4
+432,2026-03-08,Eletrônicos,89.74,Não,Boleto,5,35.4
+433,2026-03-09,Beleza,270.36,Não,Cartão de débito,5,28.4
+434,2026-03-10,Alimentos,305.79,Não,Cartão de débito,3,16.3
+435,2026-03-11,Beleza,174.53,Sim,Cartão de débito,4,32.7
+436,2026-03-12,Beleza,85.3,Sim,Boleto,3,38.1
+437,2026-03-13,Roupas,105.67,Sim,Cartão de crédito,5,40.3
+438,2026-03-14,Alimentos,148.99,Não,Pix,4,27.0
+439,2026-03-15,Beleza,50.81,Não,Cartão de crédito,4,31.2
+440,2026-03-16,Eletrônicos,68.7,Não,Boleto,3,30.4
+441,2026-03-17,Eletrônicos,64.82,Não,Boleto,3,41.9
+442,2026-03-18,Casa,182.13,Sim,Pix,1,23.5
+443,2026-03-19,Alimentos,255.47,Sim,Boleto,3,26.3
+444,2026-03-20,Alimentos,201.07,Sim,Cartão de débito,4,23.3
+445,2026-03-21,Casa,232.32,Sim,Cartão de débito,5,18.4
+446,2026-03-22,Beleza,80.6,Sim,Cartão de débito,4,32.0
+447,2026-03-23,Alimentos,108.68,Não,Cartão de débito,4,42.8
+448,2026-03-24,Eletrônicos,113.88,Sim,Cartão de débito,5,28.4
+449,2026-03-25,Eletrônicos,174.13,Sim,Boleto,5,22.9
+450,2026-03-26,Roupas,87.39,Sim,Pix,5,31.5
+451,2026-03-27,Alimentos,224.35,Sim,Pix,4,34.7
+452,2026-03-28,Beleza,301.12,Não,Cartão de débito,3,28.7
+453,2026-03-29,Casa,179.24,Não,Boleto,2,41.2
+454,2026-03-30,Casa,105.7,Não,Cartão de crédito,5,23.5
+455,2026-03-31,Beleza,75.88,Não,Cartão de crédito,2,27.7
+456,2026-04-01,Roupas,64.93,Sim,Boleto,3,32.4
+457,2026-04-02,Casa,28.6,Não,Cartão de débito,4,33.1
+458,2026-04-03,Alimentos,116.07,Sim,Pix,4,30.4
+459,2026-04-04,Roupas,111.98,Sim,Boleto,4,19.8
+460,2026-04-05,Alimentos,216.65,Sim,Cartão de crédito,3,48.7
+461,2026-04-06,Eletrônicos,91.17,Sim,Cartão de crédito,4,28.1
+462,2026-04-07,Roupas,120.15,Sim,Cartão de crédito,4,30.9
+463,2026-04-08,Casa,157.76,Sim,Cartão de débito,5,34.9
+464,2026-04-09,Roupas,177.57,Não,Cartão de crédito,5,24.9
+465,2026-04-10,Roupas,202.79,Sim,Boleto,5,30.5
+466,2026-04-11,Roupas,148.67,Sim,Boleto,5,24.6
+467,2026-04-12,Roupas,53.0,Não,Cartão de crédito,4,33.3
+468,2026-04-13,Alimentos,168.7,Sim,Boleto,3,27.8
+469,2026-04-14,Eletrônicos,86.91,Sim,Cartão de crédito,4,32.1
+470,2026-04-15,Beleza,262.15,Não,Cartão de crédito,4,21.6
+471,2026-04-16,Roupas,135.08,Sim,Pix,4,23.4
+472,2026-04-17,Casa,153.97,Sim,Cartão de débito,4,19.1
+473,2026-04-18,Roupas,478.54,Não,Cartão de débito,4,24.3
+474,2026-04-19,Casa,204.79,Sim,Pix,3,9.4
+475,2026-04-20,Alimentos,166.94,Não,Pix,4,27.5
+476,2026-04-21,Casa,122.34,Não,Cartão de débito,3,25.7
+477,2026-04-22,Beleza,56.27,Sim,Cartão de crédito,5,31.2
+478,2026-04-23,Eletrônicos,116.98,Não,Cartão de crédito,3,30.4
+479,2026-04-24,Casa,75.25,Não,Cartão de débito,2,40.1
+480,2026-04-25,Casa,321.44,Sim,Cartão de crédito,4,50.8
+481,2026-04-26,Eletrônicos,168.22,Não,Pix,4,39.1
+482,2026-04-27,Beleza,256.85,Sim,Cartão de crédito,4,26.4
+483,2026-04-28,Roupas,89.48,Não,Cartão de crédito,3,26.1
+484,2026-04-29,Casa,78.97,Sim,Boleto,4,36.9
+485,2026-04-30,Eletrônicos,193.58,Não,Boleto,3,16.5
+486,2026-05-01,Alimentos,73.2,Sim,Boleto,5,27.5
+487,2026-05-02,Eletrônicos,100.71,Não,Cartão de crédito,5,28.1
+488,2026-05-03,Alimentos,329.89,Sim,Cartão de débito,4,34.7
+489,2026-05-04,Beleza,103.29,Não,Pix,3,34.9
+490,2026-05-05,Roupas,47.82,Não,Cartão de crédito,5,24.0
+491,2026-05-06,Eletrônicos,35.05,Não,Cartão de débito,1,26.7
+492,2026-05-07,Casa,43.53,Não,Cartão de crédito,4,33.6
+493,2026-05-08,Beleza,265.27,Não,Pix,3,23.6
+494,2026-05-09,Eletrônicos,93.16,Não,Cartão de crédito,5,39.6
+495,2026-05-10,Casa,470.27,Não,Pix,1,34.9
+496,2026-05-11,Eletrônicos,303.04,Sim,Cartão de crédito,4,31.4
+497,2026-05-12,Alimentos,373.36,Não,Pix,5,33.1
+498,2026-05-13,Eletrônicos,235.64,Não,Cartão de crédito,4,26.3
+499,2026-05-14,Eletrônicos,187.8,Não,Pix,2,25.0
+500,2026-05-15,Eletrônicos,77.06,Não,Boleto,5,26.6
+501,2026-05-16,Beleza,133.06,Sim,Cartão de crédito,4,34.0
+502,2026-05-17,Eletrônicos,198.66,Sim,Cartão de crédito,4,31.6
+503,2026-05-18,Casa,227.53,Não,Cartão de débito,3,26.6
+504,2026-05-19,Alimentos,60.15,Não,Cartão de débito,4,36.0
+505,2026-05-20,Alimentos,118.14,Não,Pix,4,28.6
+506,2026-05-21,Eletrônicos,126.7,Não,Cartão de crédito,2,24.5
+507,2026-05-22,Beleza,123.64,Não,Pix,2,32.0
+508,2026-05-23,Beleza,65.97,Sim,Boleto,5,21.9
+509,2026-05-24,Casa,349.24,Não,Cartão de débito,3,16.5
+510,2026-05-25,Eletrônicos,115.68,Não,Pix,3,30.0
+511,2026-05-26,Alimentos,69.34,Sim,Pix,4,24.7
+512,2026-05-27,Beleza,353.99,Não,Cartão de débito,5,28.0
+513,2026-05-28,Eletrônicos,303.2,Não,Cartão de crédito,2,22.3
+514,2026-05-29,Beleza,145.17,Sim,Pix,4,39.7
+515,2026-05-30,Beleza,34.79,Sim,Cartão de débito,2,24.7
+516,2026-05-31,Alimentos,98.79,Não,Cartão de crédito,1,26.5
+517,2026-06-01,Roupas,40.91,Sim,Boleto,2,33.0
+518,2026-06-02,Casa,179.82,Não,Cartão de débito,5,19.0
+519,2026-06-03,Casa,94.4,Não,Pix,2,18.4
+520,2026-06-04,Alimentos,131.1,Não,Boleto,1,33.0
+521,2026-06-05,Beleza,336.7,Não,Cartão de crédito,4,26.4
+522,2026-06-06,Eletrônicos,89.96,Sim,Cartão de crédito,5,22.8
+523,2026-06-07,Beleza,175.39,Não,Cartão de débito,3,34.8
+524,2026-06-08,Alimentos,206.17,Sim,Cartão de débito,4,23.5
+525,2026-06-09,Casa,260.7,Não,Cartão de débito,1,27.8
+526,2026-06-10,Beleza,125.32,Sim,Cartão de crédito,4,22.8
+527,2026-06-11,Casa,117.39,Não,Boleto,4,32.4
+528,2026-06-12,Eletrônicos,115.68,Sim,Cartão de crédito,4,40.7
+529,2026-06-13,Casa,165.63,Sim,Pix,3,15.1
+530,2026-06-14,Casa,296.12,Sim,Cartão de crédito,3,30.9
+531,2026-06-15,Roupas,112.4,Sim,Pix,2,36.9
+532,2026-06-16,Roupas,17.19,Não,Boleto,4,26.6
+533,2026-06-17,Roupas,219.32,Sim,Cartão de débito,2,21.0
+534,2026-06-18,Casa,138.88,Não,Cartão de débito,5,33.4
+535,2026-06-19,Alimentos,180.05,Não,Cartão de crédito,5,38.0
+536,2026-06-20,Casa,42.12,Não,Cartão de débito,5,37.1
+537,2026-06-21,Alimentos,94.63,Sim,Boleto,5,32.9
+538,2026-06-22,Alimentos,209.27,Sim,Cartão de débito,4,30.8
+539,2026-06-23,Roupas,54.9,Não,Cartão de crédito,5,22.8
+540,2026-06-24,Beleza,175.16,Sim,Boleto,3,36.9
+541,2026-06-25,Eletrônicos,130.44,Sim,Pix,4,36.5
+542,2026-06-26,Roupas,81.9,Não,Cartão de crédito,4,20.9
+543,2026-06-27,Roupas,77.52,Não,Pix,4,32.9
+544,2026-06-28,Beleza,66.4,Não,Boleto,5,35.2
+545,2026-06-29,Eletrônicos,138.43,Sim,Cartão de crédito,3,37.1
+546,2026-06-30,Casa,148.26,Não,Cartão de crédito,3,29.4
+547,2026-07-01,Casa,105.55,Sim,Boleto,5,23.1
+548,2026-07-02,Roupas,63.55,Sim,Cartão de débito,2,26.0
+549,2026-07-03,Eletrônicos,172.25,Não,Cartão de crédito,4,21.9
+550,2026-07-04,Roupas,221.6,Sim,Cartão de crédito,5,29.6
+551,2026-07-05,Alimentos,190.55,Sim,Pix,4,28.0
+552,2026-07-06,Roupas,381.76,Sim,Cartão de débito,4,47.2
+553,2026-07-07,Roupas,118.95,Não,Pix,3,37.2
+554,2026-07-08,Casa,280.04,Não,Pix,3,37.8
+555,2026-07-09,Casa,87.24,Não,Cartão de débito,5,33.8
+556,2026-07-10,Casa,78.15,Não,Cartão de débito,4,27.1
+557,2026-07-11,Alimentos,143.6,Sim,Boleto,4,27.8
+558,2026-07-12,Casa,314.84,Não,Cartão de débito,2,28.5
+559,2026-07-13,Eletrônicos,110.9,Sim,Cartão de crédito,1,31.5
+560,2026-07-14,Beleza,42.09,Sim,Cartão de débito,5,33.1
+561,2026-07-15,Eletrônicos,219.22,Não,Boleto,4,30.0
+562,2026-07-16,Eletrônicos,127.08,Não,Boleto,4,27.7
+563,2026-07-17,Casa,159.24,Sim,Boleto,2,25.2
+564,2026-07-18,Beleza,80.89,Sim,Cartão de débito,4,18.9
+565,2026-07-19,Beleza,142.8,Sim,Cartão de débito,5,40.3
+566,2026-07-20,Beleza,47.0,Sim,Pix,4,47.6
+567,2026-07-21,Alimentos,352.23,Não,Pix,2,39.6
+568,2026-07-22,Casa,242.39,Não,Cartão de crédito,4,19.9
+569,2026-07-23,Beleza,138.95,Não,Pix,5,36.3
+570,2026-07-24,Alimentos,215.79,Não,Cartão de crédito,4,38.2
+571,2026-07-25,Roupas,87.39,Sim,Boleto,5,26.8
+572,2026-07-26,Roupas,236.35,Não,Pix,4,33.9
+573,2026-07-27,Alimentos,107.82,Não,Cartão de débito,5,26.3
+574,2026-07-28,Alimentos,103.02,Não,Pix,4,42.2
+575,2026-07-29,Casa,69.56,Não,Cartão de crédito,2,32.9
+576,2026-07-30,Casa,171.0,Não,Pix,3,22.7
+577,2026-07-31,Roupas,135.32,Sim,Boleto,3,35.4
+578,2026-08-01,Beleza,285.07,Não,Cartão de débito,5,38.5
+579,2026-08-02,Roupas,64.04,Sim,Cartão de crédito,5,31.6
+580,2026-08-03,Beleza,171.45,Sim,Cartão de débito,4,33.8
+581,2026-08-04,Beleza,255.68,Sim,Cartão de débito,3,29.4
+582,2026-08-05,Casa,476.23,Sim,Cartão de crédito,3,20.9
+583,2026-08-06,Eletrônicos,149.84,Não,Cartão de débito,5,28.8
+584,2026-08-07,Eletrônicos,106.53,Não,Cartão de débito,4,34.2
+585,2026-08-08,Alimentos,147.57,Não,Pix,3,29.0
+586,2026-08-09,Casa,272.44,Não,Cartão de débito,4,36.4
+587,2026-08-10,Beleza,272.38,Não,Cartão de débito,1,26.9
+588,2026-08-11,Eletrônicos,123.92,Sim,Cartão de débito,3,27.4
+589,2026-08-12,Beleza,269.74,Sim,Cartão de débito,4,36.6
+590,2026-08-13,Eletrônicos,131.47,Não,Cartão de crédito,2,31.8
+591,2026-08-14,Eletrônicos,214.42,Não,Boleto,5,26.7
+592,2026-08-15,Eletrônicos,183.14,Não,Pix,3,38.3
+593,2026-08-16,Casa,103.84,Sim,Cartão de débito,2,24.5
+594,2026-08-17,Roupas,71.31,Sim,Cartão de débito,3,24.2
+595,2026-08-18,Beleza,259.45,Não,Cartão de crédito,5,7.4
+596,2026-08-19,Casa,300.11,Sim,Boleto,4,25.6
+597,2026-08-20,Casa,169.09,Sim,Cartão de débito,4,40.5
+598,2026-08-21,Casa,131.37,Não,Cartão de crédito,1,13.4
+599,2026-08-22,Casa,58.38,Sim,Pix,1,22.4
+600,2026-08-23,Casa,255.72,Não,Pix,4,33.5
+601,2026-08-24,Alimentos,157.83,Sim,Cartão de débito,5,12.0
+602,2026-08-25,Beleza,113.29,Sim,Cartão de débito,5,25.9
+603,2026-08-26,Casa,217.88,Sim,Boleto,2,39.1
+604,2026-08-27,Beleza,50.86,Não,Boleto,4,46.3
+605,2026-08-28,Alimentos,67.2,Sim,Cartão de débito,5,32.3
+606,2026-08-29,Alimentos,85.3,Não,Cartão de crédito,4,22.6
+607,2026-08-30,Beleza,179.85,Sim,Boleto,5,22.3
+608,2026-08-31,Eletrônicos,148.54,Não,Cartão de débito,2,31.2
+609,2026-09-01,Roupas,192.16,Sim,Boleto,5,32.2
+610,2026-09-02,Eletrônicos,246.01,Não,Cartão de débito,5,44.9
+611,2026-09-03,Eletrônicos,196.13,Não,Pix,5,37.8
+612,2026-09-04,Eletrônicos,356.39,Não,Cartão de débito,4,30.7
+613,2026-09-05,Casa,245.69,Sim,Pix,4,27.3
+614,2026-09-06,Alimentos,123.74,Sim,Boleto,5,54.1
+615,2026-09-07,Eletrônicos,94.23,Sim,Cartão de débito,3,35.0
+616,2026-09-08,Alimentos,126.08,Não,Boleto,3,24.6
+617,2026-09-09,Beleza,200.05,Não,Pix,5,28.2
+618,2026-09-10,Roupas,100.84,Não,Cartão de débito,5,23.0
+619,2026-09-11,Beleza,203.21,Sim,Boleto,5,10.8
+620,2026-09-12,Beleza,190.15,Sim,Pix,3,32.5
+621,2026-09-13,Casa,70.61,Sim,Boleto,5,44.3
+622,2026-09-14,Roupas,243.11,Não,Cartão de crédito,5,17.0
+623,2026-09-15,Beleza,165.63,Não,Pix,2,30.4
+624,2026-09-16,Beleza,346.78,Não,Pix,4,24.3
+625,2026-09-17,Roupas,131.75,Sim,Pix,3,34.2
+626,2026-09-18,Roupas,110.08,Não,Cartão de débito,3,28.6
+627,2026-09-19,Beleza,64.48,Não,Cartão de débito,5,19.1
+628,2026-09-20,Roupas,63.77,Sim,Cartão de débito,4,22.2
+629,2026-09-21,Beleza,226.95,Não,Cartão de crédito,5,23.4
+630,2026-09-22,Beleza,327.45,Não,Cartão de crédito,5,40.8
+631,2026-09-23,Casa,124.99,Não,Pix,4,40.3
+632,2026-09-24,Eletrônicos,120.02,Não,Cartão de crédito,5,27.5
+633,2026-09-25,Beleza,139.14,Sim,Boleto,4,39.8
+634,2026-09-26,Alimentos,252.48,Sim,Pix,5,28.6
+635,2026-09-27,Eletrônicos,71.04,Não,Pix,3,27.4
+636,2026-09-28,Eletrônicos,153.76,Sim,Boleto,5,30.5
+637,2026-09-29,Eletrônicos,229.86,Não,Pix,3,32.3
+638,2026-09-30,Casa,178.58,Não,Cartão de crédito,3,25.6
+639,2026-10-01,Beleza,12.01,Não,Cartão de débito,5,30.2
+640,2026-10-02,Casa,196.69,Não,Boleto,4,36.3
+641,2026-10-03,Beleza,179.58,Sim,Cartão de crédito,4,31.0
+642,2026-10-04,Casa,279.88,Sim,Boleto,4,30.3
+643,2026-10-05,Casa,313.05,Sim,Boleto,5,34.0
+644,2026-10-06,Alimentos,272.09,Não,Pix,3,35.3
+645,2026-10-07,Casa,139.59,Sim,Pix,2,29.5
+646,2026-10-08,Roupas,40.64,Sim,Cartão de crédito,3,26.2
+647,2026-10-09,Alimentos,119.48,Não,Boleto,4,31.5
+648,2026-10-10,Casa,136.93,Não,Pix,3,17.2
+649,2026-10-11,Eletrônicos,325.14,Sim,Pix,4,28.3
+650,2026-10-12,Roupas,81.43,Sim,Boleto,4,10.2
+651,2026-10-13,Roupas,51.99,Não,Cartão de crédito,2,16.6
+652,2026-10-14,Roupas,101.26,Sim,Cartão de crédito,4,15.4
+653,2026-10-15,Alimentos,84.41,Sim,Boleto,5,38.4
+654,2026-10-16,Casa,48.32,Sim,Cartão de crédito,3,30.1
+655,2026-10-17,Casa,126.66,Não,Pix,4,19.9
+656,2026-10-18,Eletrônicos,140.18,Sim,Boleto,4,33.9
+657,2026-10-19,Eletrônicos,46.22,Não,Pix,4,37.9
+658,2026-10-20,Roupas,109.65,Não,Cartão de débito,5,34.1
+659,2026-10-21,Eletrônicos,80.87,Não,Cartão de débito,4,28.5
+660,2026-10-22,Alimentos,31.35,Sim,Cartão de crédito,4,31.9
+661,2026-10-23,Casa,142.95,Não,Cartão de débito,1,37.2
+662,2026-10-24,Roupas,151.51,Não,Pix,4,26.2
+663,2026-10-25,Eletrônicos,80.88,Não,Cartão de débito,4,30.2
+664,2026-10-26,Alimentos,241.9,Não,Pix,1,27.9
+665,2026-10-27,Alimentos,135.08,Não,Cartão de crédito,4,17.1
+666,2026-10-28,Eletrônicos,83.45,Não,Cartão de crédito,5,37.3
+667,2026-10-29,Casa,43.99,Não,Pix,4,46.5
+668,2026-10-30,Eletrônicos,156.36,Não,Cartão de débito,4,23.0
+669,2026-10-31,Roupas,179.33,Sim,Cartão de crédito,5,37.7
+670,2026-11-01,Eletrônicos,97.65,Sim,Boleto,5,23.3
+671,2026-11-02,Alimentos,145.68,Sim,Cartão de crédito,4,31.1
+672,2026-11-03,Eletrônicos,313.04,Não,Cartão de débito,5,42.1
+673,2026-11-04,Casa,220.78,Não,Boleto,5,25.8
+674,2026-11-05,Beleza,23.51,Não,Cartão de débito,4,29.9
+675,2026-11-06,Eletrônicos,82.81,Não,Pix,4,15.6
+676,2026-11-07,Casa,122.9,Não,Boleto,4,24.7
+677,2026-11-08,Casa,139.71,Não,Cartão de débito,5,14.7
+678,2026-11-09,Alimentos,147.58,Sim,Boleto,4,33.4
+679,2026-11-10,Casa,172.77,Não,Cartão de débito,2,36.7
+680,2026-11-11,Casa,125.44,Sim,Boleto,5,28.2
+681,2026-11-12,Casa,134.88,Sim,Cartão de débito,4,32.3
+682,2026-11-13,Casa,227.28,Sim,Pix,2,27.4
+683,2026-11-14,Roupas,158.18,Sim,Boleto,4,35.9
+684,2026-11-15,Roupas,60.05,Não,Boleto,4,31.0
+685,2026-11-16,Alimentos,142.4,Não,Boleto,5,14.1
+686,2026-11-17,Eletrônicos,123.11,Sim,Boleto,3,37.5
+687,2026-11-18,Casa,31.15,Não,Pix,5,26.9
+688,2026-11-19,Eletrônicos,146.82,Não,Boleto,4,19.8
+689,2026-11-20,Eletrônicos,65.8,Sim,Cartão de crédito,2,26.5
+690,2026-11-21,Alimentos,229.19,Não,Pix,5,14.8
+691,2026-11-22,Casa,171.34,Sim,Cartão de crédito,4,20.0
+692,2026-11-23,Casa,57.69,Não,Boleto,3,31.1
+693,2026-11-24,Beleza,223.34,Não,Cartão de débito,4,31.8
+694,2026-11-25,Eletrônicos,282.41,Sim,Cartão de crédito,5,32.5
+695,2026-11-26,Eletrônicos,113.94,Sim,Boleto,3,30.0
+696,2026-11-27,Roupas,122.66,Não,Cartão de crédito,3,24.5
+697,2026-11-28,Beleza,211.1,Não,Boleto,2,29.6
+698,2026-11-29,Roupas,270.7,Sim,Boleto,3,26.5
+699,2026-11-30,Roupas,38.45,Não,Boleto,5,17.0
+700,2026-12-01,Roupas,62.62,Não,Cartão de débito,4,23.8
+701,2026-12-02,Alimentos,102.52,Não,Cartão de crédito,3,37.1
+702,2026-12-03,Alimentos,109.73,Não,Pix,3,42.7
+703,2026-12-04,Roupas,207.66,Não,Pix,3,35.2
+704,2026-12-05,Beleza,271.49,Não,Pix,5,42.3
+705,2026-12-06,Eletrônicos,282.84,Não,Pix,3,30.7
+706,2026-12-07,Beleza,37.7,Sim,Boleto,5,43.9
+707,2026-12-08,Casa,77.76,Sim,Cartão de crédito,4,46.4
+708,2026-12-09,Alimentos,55.81,Sim,Cartão de crédito,3,16.1
+709,2026-12-10,Eletrônicos,90.57,Não,Cartão de débito,5,31.8
+710,2026-12-11,Eletrônicos,77.55,Não,Cartão de crédito,4,30.7
+711,2026-12-12,Casa,171.04,Sim,Cartão de crédito,5,26.6
+712,2026-12-13,Casa,183.1,Não,Cartão de crédito,5,33.9
+713,2026-12-14,Roupas,133.86,Não,Cartão de débito,2,30.3
+714,2026-12-15,Alimentos,126.25,Sim,Pix,2,24.1
+715,2026-12-16,Alimentos,105.35,Não,Cartão de crédito,5,29.8
+716,2026-12-17,Beleza,113.3,Sim,Cartão de débito,3,39.6
+717,2026-12-18,Roupas,311.09,Sim,Cartão de débito,3,31.5
+718,2026-12-19,Roupas,198.72,Não,Boleto,1,35.0
+719,2026-12-20,Roupas,107.89,Não,Cartão de débito,1,27.8
+720,2026-12-21,Roupas,124.76,Sim,Pix,5,33.6
+721,2026-12-22,Alimentos,173.33,Não,Cartão de crédito,2,20.3
+722,2026-12-23,Alimentos,57.68,Não,Cartão de débito,4,26.0
+723,2026-12-24,Roupas,145.35,Sim,Pix,4,29.2
+724,2026-12-25,Beleza,192.51,Sim,Cartão de débito,4,19.8
+725,2026-12-26,Eletrônicos,178.55,Não,Cartão de débito,1,23.4
+726,2026-12-27,Eletrônicos,78.8,Sim,Cartão de débito,5,32.5
+727,2026-12-28,Beleza,88.79,Não,Cartão de débito,1,31.0
+728,2026-12-29,Roupas,28.22,Não,Cartão de débito,5,36.5
+729,2026-12-30,Alimentos,204.2,Não,Pix,5,25.2
+730,2026-12-31,Eletrônicos,384.5,Sim,Cartão de crédito,4,30.5
+731,2027-01-01,Casa,71.47,Não,Cartão de crédito,4,24.6
+732,2027-01-02,Casa,244.94,Não,Cartão de crédito,4,35.6
+733,2027-01-03,Beleza,365.67,Sim,Cartão de crédito,4,39.5
+734,2027-01-04,Roupas,98.84,Sim,Pix,5,33.9
+735,2027-01-05,Eletrônicos,124.87,Sim,Boleto,5,38.5
+736,2027-01-06,Roupas,155.14,Não,Boleto,3,30.3
+737,2027-01-07,Eletrônicos,175.28,Não,Pix,4,36.4
+738,2027-01-08,Beleza,160.1,Sim,Pix,5,30.6
+739,2027-01-09,Beleza,103.84,Não,Cartão de débito,5,21.8
+740,2027-01-10,Casa,190.8,Sim,Cartão de débito,4,32.0
+741,2027-01-11,Roupas,105.37,Não,Cartão de débito,4,22.0
+742,2027-01-12,Casa,166.55,Sim,Cartão de crédito,3,48.7
+743,2027-01-13,Roupas,130.96,Não,Cartão de débito,5,27.3
+744,2027-01-14,Casa,34.64,Não,Boleto,2,35.2
+745,2027-01-15,Alimentos,265.19,Não,Cartão de crédito,4,29.9
+746,2027-01-16,Alimentos,90.37,Sim,Cartão de débito,3,20.1
+747,2027-01-17,Alimentos,279.98,Sim,Cartão de crédito,3,14.8
+748,2027-01-18,Alimentos,239.48,Não,Boleto,4,36.0
+749,2027-01-19,Eletrônicos,152.4,Sim,Cartão de débito,5,42.4
+750,2027-01-20,Alimentos,180.57,Sim,Boleto,2,24.1
+751,2027-01-21,Beleza,193.26,Sim,Boleto,4,16.7
+752,2027-01-22,Beleza,117.86,Não,Boleto,2,27.4
+753,2027-01-23,Eletrônicos,121.36,Não,Cartão de débito,3,22.5
+754,2027-01-24,Alimentos,187.91,Não,Pix,4,24.8
+755,2027-01-25,Alimentos,131.81,Sim,Cartão de débito,4,34.9
+756,2027-01-26,Alimentos,104.06,Sim,Boleto,3,29.6
+757,2027-01-27,Casa,79.66,Não,Cartão de débito,3,23.4
+758,2027-01-28,Roupas,169.41,Não,Boleto,2,34.7
+759,2027-01-29,Casa,88.43,Sim,Pix,3,35.3
+760,2027-01-30,Roupas,216.87,Não,Cartão de crédito,5,27.3
+761,2027-01-31,Alimentos,227.28,Sim,Pix,5,31.1
+762,2027-02-01,Alimentos,179.77,Não,Pix,3,34.2
+763,2027-02-02,Casa,201.73,Sim,Cartão de crédito,4,33.4
+764,2027-02-03,Casa,180.08,Não,Cartão de débito,5,30.3
+765,2027-02-04,Roupas,209.95,Não,Cartão de crédito,1,41.5
+766,2027-02-05,Beleza,204.89,Não,Cartão de débito,5,34.7
+767,2027-02-06,Roupas,164.14,Sim,Cartão de débito,5,26.4
+768,2027-02-07,Casa,241.19,Não,Boleto,2,26.4
+769,2027-02-08,Casa,120.46,Não,Boleto,3,25.5
+770,2027-02-09,Eletrônicos,81.29,Sim,Cartão de crédito,5,35.1
+771,2027-02-10,Casa,78.53,Não,Pix,4,25.0
+772,2027-02-11,Eletrônicos,109.74,Não,Cartão de crédito,1,26.6
+773,2027-02-12,Beleza,30.78,Não,Cartão de débito,3,38.5
+774,2027-02-13,Roupas,151.52,Não,Boleto,4,31.5
+775,2027-02-14,Roupas,194.73,Sim,Cartão de crédito,4,39.6
+776,2027-02-15,Eletrônicos,225.47,Não,Cartão de crédito,5,36.4
+777,2027-02-16,Roupas,40.44,Sim,Boleto,5,20.6
+778,2027-02-17,Casa,80.25,Não,Boleto,3,29.2
+779,2027-02-18,Alimentos,213.17,Não,Boleto,4,37.9
+780,2027-02-19,Eletrônicos,118.13,Não,Cartão de débito,4,20.2
+781,2027-02-20,Roupas,192.24,Sim,Boleto,4,33.4
+782,2027-02-21,Eletrônicos,55.59,Sim,Pix,3,29.7
+783,2027-02-22,Eletrônicos,278.14,Não,Cartão de crédito,5,16.0
+784,2027-02-23,Alimentos,52.48,Não,Boleto,5,31.0
+785,2027-02-24,Casa,148.91,Não,Boleto,4,23.3
+786,2027-02-25,Eletrônicos,151.2,Não,Cartão de débito,4,20.7
+787,2027-02-26,Roupas,97.09,Não,Cartão de débito,3,30.1
+788,2027-02-27,Beleza,176.13,Sim,Cartão de crédito,4,14.6
+789,2027-02-28,Eletrônicos,179.01,Sim,Pix,4,24.6
+790,2027-03-01,Eletrônicos,168.01,Sim,Cartão de crédito,4,50.4
+791,2027-03-02,Alimentos,95.94,Sim,Boleto,5,35.2
+792,2027-03-03,Casa,84.27,Não,Pix,4,22.9
+793,2027-03-04,Beleza,102.63,Não,Pix,4,41.2
+794,2027-03-05,Roupas,76.83,Não,Pix,5,22.1
+795,2027-03-06,Beleza,247.41,Sim,Pix,3,25.6
+796,2027-03-07,Roupas,108.31,Sim,Cartão de crédito,4,20.8
+797,2027-03-08,Casa,146.41,Sim,Cartão de débito,3,32.0
+798,2027-03-09,Roupas,212.69,Sim,Cartão de débito,4,40.9
+799,2027-03-10,Alimentos,74.32,Não,Boleto,5,22.0
+800,2027-03-11,Alimentos,50.87,Sim,Cartão de débito,4,13.5
+801,2027-03-12,Alimentos,77.0,Não,Cartão de débito,5,38.7
+802,2027-03-13,Alimentos,155.94,Sim,Cartão de débito,4,42.4
+803,2027-03-14,Beleza,149.77,Não,Cartão de débito,3,14.0
+804,2027-03-15,Casa,167.82,Não,Boleto,5,33.7
+805,2027-03-16,Roupas,125.08,Sim,Cartão de crédito,3,31.8
+806,2027-03-17,Roupas,16.89,Não,Pix,3,23.7
+807,2027-03-18,Alimentos,122.67,Não,Cartão de débito,4,18.8
+808,2027-03-19,Alimentos,228.71,Não,Cartão de crédito,3,37.9
+809,2027-03-20,Eletrônicos,261.87,Sim,Cartão de débito,1,31.4
+810,2027-03-21,Casa,140.7,Não,Cartão de débito,4,32.0
+811,2027-03-22,Beleza,150.1,Não,Pix,4,25.0
+812,2027-03-23,Roupas,190.2,Não,Pix,4,23.6
+813,2027-03-24,Eletrônicos,257.76,Não,Pix,5,10.4
+814,2027-03-25,Eletrônicos,133.38,Não,Cartão de débito,4,28.2
+815,2027-03-26,Roupas,188.69,Não,Cartão de débito,5,41.5
+816,2027-03-27,Beleza,93.24,Não,Cartão de débito,2,22.9
+817,2027-03-28,Eletrônicos,56.44,Não,Pix,4,17.8
+818,2027-03-29,Eletrônicos,99.64,Não,Boleto,5,33.5
+819,2027-03-30,Casa,290.56,Não,Cartão de crédito,4,35.0
+820,2027-03-31,Beleza,190.86,Não,Boleto,5,25.3
+821,2027-04-01,Eletrônicos,60.29,Não,Cartão de débito,4,27.2
+822,2027-04-02,Beleza,195.91,Sim,Cartão de débito,2,32.1
+823,2027-04-03,Roupas,63.57,Não,Boleto,4,28.8
+824,2027-04-04,Alimentos,166.49,Não,Cartão de débito,4,38.0
+825,2027-04-05,Eletrônicos,72.41,Não,Cartão de crédito,5,49.5
+826,2027-04-06,Casa,57.89,Não,Cartão de débito,3,16.3
+827,2027-04-07,Roupas,317.46,Sim,Cartão de crédito,5,39.8
+828,2027-04-08,Beleza,108.26,Não,Boleto,5,30.8
+829,2027-04-09,Roupas,188.9,Sim,Boleto,3,41.1
+830,2027-04-10,Eletrônicos,136.7,Não,Cartão de débito,3,35.8
+831,2027-04-11,Beleza,67.1,Não,Cartão de crédito,5,30.5
+832,2027-04-12,Alimentos,115.53,Não,Cartão de débito,5,36.1
+833,2027-04-13,Roupas,67.51,Sim,Pix,4,26.8
+834,2027-04-14,Eletrônicos,443.26,Não,Pix,3,23.8
+835,2027-04-15,Casa,208.2,Sim,Pix,4,36.5
+836,2027-04-16,Beleza,135.18,Sim,Pix,4,23.2
+837,2027-04-17,Roupas,183.18,Sim,Cartão de débito,3,35.1
+838,2027-04-18,Roupas,200.69,Sim,Pix,5,30.2
+839,2027-04-19,Alimentos,200.99,Não,Cartão de crédito,2,11.4
+840,2027-04-20,Alimentos,196.16,Não,Boleto,1,25.4
+841,2027-04-21,Casa,187.73,Sim,Boleto,4,32.7
+842,2027-04-22,Casa,141.82,Não,Pix,4,26.8
+843,2027-04-23,Eletrônicos,304.02,Sim,Pix,3,9.6
+844,2027-04-24,Eletrônicos,147.24,Não,Pix,4,40.6
+845,2027-04-25,Casa,137.53,Não,Cartão de débito,3,31.4
+846,2027-04-26,Casa,147.99,Não,Boleto,3,33.5
+847,2027-04-27,Beleza,154.26,Não,Pix,3,26.2
+848,2027-04-28,Alimentos,40.68,Não,Cartão de crédito,5,34.3
+849,2027-04-29,Eletrônicos,76.48,Sim,Pix,4,44.7
+850,2027-04-30,Alimentos,125.08,Não,Boleto,4,24.1
+851,2027-05-01,Alimentos,39.14,Sim,Pix,4,43.3
+852,2027-05-02,Casa,135.05,Não,Boleto,5,33.2
+853,2027-05-03,Beleza,153.07,Não,Pix,3,23.0
+854,2027-05-04,Roupas,54.64,Não,Cartão de crédito,4,47.7
+855,2027-05-05,Beleza,89.07,Sim,Pix,5,33.1
+856,2027-05-06,Beleza,267.74,Não,Cartão de crédito,4,35.4
+857,2027-05-07,Alimentos,184.25,Sim,Cartão de crédito,2,27.8
+858,2027-05-08,Beleza,178.29,Não,Pix,4,23.6
+859,2027-05-09,Eletrônicos,249.77,Sim,Cartão de crédito,2,31.3
+860,2027-05-10,Alimentos,77.48,Sim,Cartão de débito,4,42.7
+861,2027-05-11,Eletrônicos,54.76,Não,Pix,5,27.5
+862,2027-05-12,Roupas,231.29,Não,Pix,3,29.8
+863,2027-05-13,Alimentos,127.23,Sim,Cartão de crédito,5,41.7
+864,2027-05-14,Roupas,76.11,Sim,Cartão de crédito,1,27.6
+865,2027-05-15,Alimentos,40.43,Não,Pix,5,34.1
+866,2027-05-16,Casa,148.99,Não,Cartão de débito,4,37.0
+867,2027-05-17,Beleza,118.41,Não,Cartão de crédito,3,28.4
+868,2027-05-18,Casa,106.23,Sim,Cartão de crédito,2,32.5
+869,2027-05-19,Roupas,22.0,Sim,Boleto,5,35.3
+870,2027-05-20,Beleza,301.82,Sim,Cartão de débito,2,26.8
+871,2027-05-21,Alimentos,47.59,Sim,Cartão de débito,3,36.5
+872,2027-05-22,Beleza,112.72,Não,Pix,3,25.6
+873,2027-05-23,Eletrônicos,101.27,Não,Cartão de débito,4,24.6
+874,2027-05-24,Beleza,187.39,Sim,Pix,4,17.8
+875,2027-05-25,Eletrônicos,40.79,Sim,Boleto,2,26.0
+876,2027-05-26,Beleza,174.74,Sim,Cartão de débito,3,23.5
+877,2027-05-27,Eletrônicos,149.43,Não,Cartão de crédito,3,26.8
+878,2027-05-28,Roupas,86.26,Não,Boleto,3,34.9
+879,2027-05-29,Casa,171.22,Sim,Pix,4,16.2
+880,2027-05-30,Alimentos,134.9,Sim,Boleto,5,14.2
+881,2027-05-31,Beleza,341.58,Não,Pix,3,24.0
+882,2027-06-01,Casa,118.35,Não,Boleto,4,33.7
+883,2027-06-02,Alimentos,69.49,Não,Pix,4,32.3
+884,2027-06-03,Alimentos,175.74,Sim,Cartão de débito,5,23.9
+885,2027-06-04,Eletrônicos,109.37,Sim,Cartão de crédito,5,39.4
+886,2027-06-05,Roupas,133.28,Não,Pix,5,24.7
+887,2027-06-06,Roupas,55.08,Sim,Boleto,3,33.7
+888,2027-06-07,Casa,189.03,Sim,Pix,2,27.1
+889,2027-06-08,Roupas,98.52,Não,Pix,3,23.0
+890,2027-06-09,Beleza,156.24,Sim,Pix,3,25.2
+891,2027-06-10,Roupas,388.75,Não,Boleto,4,35.9
+892,2027-06-11,Casa,114.16,Sim,Cartão de crédito,5,32.9
+893,2027-06-12,Roupas,203.79,Sim,Cartão de débito,5,37.7
+894,2027-06-13,Beleza,119.08,Não,Cartão de crédito,5,32.9
+895,2027-06-14,Eletrônicos,87.03,Sim,Pix,4,17.1
+896,2027-06-15,Casa,272.93,Não,Boleto,4,46.9
+897,2027-06-16,Eletrônicos,31.62,Não,Cartão de crédito,3,33.0
+898,2027-06-17,Eletrônicos,233.67,Sim,Pix,2,34.1
+899,2027-06-18,Eletrônicos,28.49,Não,Cartão de débito,5,27.0
+900,2027-06-19,Alimentos,220.3,Sim,Cartão de débito,1,38.9
+901,2027-06-20,Alimentos,134.5,Não,Cartão de débito,4,21.3
+902,2027-06-21,Eletrônicos,69.63,Sim,Pix,3,34.9
+903,2027-06-22,Casa,102.78,Não,Boleto,4,13.4
+904,2027-06-23,Beleza,197.59,Sim,Cartão de crédito,5,35.4
+905,2027-06-24,Beleza,368.57,Não,Cartão de débito,3,21.4
+906,2027-06-25,Roupas,42.05,Não,Pix,5,32.2
+907,2027-06-26,Casa,72.59,Não,Pix,3,40.9
+908,2027-06-27,Alimentos,51.54,Sim,Cartão de crédito,4,36.6
+909,2027-06-28,Eletrônicos,118.48,Sim,Cartão de débito,5,39.8
+910,2027-06-29,Roupas,223.63,Não,Pix,4,39.0
+911,2027-06-30,Beleza,46.48,Não,Cartão de crédito,5,25.8
+912,2027-07-01,Alimentos,132.35,Sim,Boleto,3,34.8
+913,2027-07-02,Alimentos,219.65,Não,Boleto,4,16.2
+914,2027-07-03,Eletrônicos,101.84,Sim,Boleto,4,24.5
+915,2027-07-04,Beleza,150.25,Não,Cartão de débito,5,41.1
+916,2027-07-05,Casa,261.83,Sim,Cartão de crédito,3,26.9
+917,2027-07-06,Alimentos,63.61,Sim,Cartão de crédito,5,15.1
+918,2027-07-07,Eletrônicos,34.45,Não,Pix,4,46.1
+919,2027-07-08,Casa,161.17,Sim,Pix,3,34.5
+920,2027-07-09,Beleza,163.78,Não,Pix,4,36.1
+921,2027-07-10,Alimentos,97.38,Não,Cartão de crédito,3,22.2
+922,2027-07-11,Casa,85.42,Sim,Pix,4,32.3
+923,2027-07-12,Casa,136.14,Sim,Cartão de crédito,5,32.1
+924,2027-07-13,Casa,62.8,Não,Cartão de crédito,4,23.4
+925,2027-07-14,Alimentos,62.87,Sim,Boleto,4,28.6
+926,2027-07-15,Alimentos,196.85,Não,Pix,4,18.0
+927,2027-07-16,Roupas,59.81,Não,Boleto,2,27.2
+928,2027-07-17,Beleza,36.23,Não,Cartão de débito,3,37.8
+929,2027-07-18,Eletrônicos,85.31,Sim,Cartão de débito,4,24.0
+930,2027-07-19,Casa,98.9,Sim,Cartão de débito,3,45.3
+931,2027-07-20,Roupas,174.73,Sim,Cartão de crédito,3,18.5
+932,2027-07-21,Eletrônicos,90.26,Sim,Cartão de crédito,4,27.9
+933,2027-07-22,Roupas,286.45,Não,Cartão de crédito,3,24.7
+934,2027-07-23,Alimentos,140.42,Não,Pix,3,28.6
+935,2027-07-24,Casa,77.63,Sim,Boleto,4,41.0
+936,2027-07-25,Eletrônicos,170.5,Sim,Cartão de crédito,2,22.1
+937,2027-07-26,Eletrônicos,283.64,Sim,Boleto,5,26.4
+938,2027-07-27,Eletrônicos,193.81,Não,Boleto,5,35.2
+939,2027-07-28,Eletrônicos,44.41,Sim,Boleto,5,30.7
+940,2027-07-29,Eletrônicos,104.38,Não,Pix,2,31.4
+941,2027-07-30,Roupas,154.82,Sim,Pix,5,22.3
+942,2027-07-31,Casa,189.26,Não,Cartão de débito,5,29.4
+943,2027-08-01,Alimentos,118.93,Não,Cartão de débito,5,39.1
+944,2027-08-02,Alimentos,108.83,Sim,Boleto,2,17.1
+945,2027-08-03,Alimentos,340.19,Sim,Cartão de débito,4,24.4
+946,2027-08-04,Alimentos,195.43,Não,Boleto,5,15.5
+947,2027-08-05,Roupas,170.8,Sim,Pix,4,34.3
+948,2027-08-06,Beleza,92.75,Não,Pix,4,39.8
+949,2027-08-07,Casa,62.17,Não,Pix,4,28.5
+950,2027-08-08,Eletrônicos,172.53,Não,Cartão de crédito,4,22.0
+951,2027-08-09,Beleza,207.58,Não,Boleto,1,22.2
+952,2027-08-10,Alimentos,132.88,Sim,Pix,4,27.6
+953,2027-08-11,Beleza,195.73,Sim,Boleto,2,27.6
+954,2027-08-12,Casa,198.57,Não,Cartão de débito,4,37.3
+955,2027-08-13,Eletrônicos,215.37,Sim,Cartão de débito,3,24.6
+956,2027-08-14,Eletrônicos,43.83,Não,Pix,4,33.5
+957,2027-08-15,Casa,106.25,Sim,Boleto,2,27.6
+958,2027-08-16,Casa,178.53,Sim,Pix,4,24.0
+959,2027-08-17,Alimentos,137.44,Não,Cartão de débito,5,27.4
+960,2027-08-18,Eletrônicos,198.92,Sim,Pix,3,32.7
+961,2027-08-19,Beleza,170.74,Não,Boleto,2,37.3
+962,2027-08-20,Roupas,23.47,Não,Cartão de débito,2,28.0
+963,2027-08-21,Roupas,244.48,Não,Cartão de crédito,5,20.4
+964,2027-08-22,Casa,97.93,Não,Cartão de débito,4,38.0
+965,2027-08-23,Alimentos,74.57,Não,Cartão de crédito,4,22.8
+966,2027-08-24,Roupas,239.95,Não,Pix,2,32.1
+967,2027-08-25,Eletrônicos,190.32,Sim,Pix,4,29.8
+968,2027-08-26,Casa,258.79,Não,Boleto,5,28.7
+969,2027-08-27,Beleza,155.82,Não,Cartão de crédito,5,26.1
+970,2027-08-28,Casa,105.4,Não,Pix,4,35.0
+971,2027-08-29,Beleza,145.39,Não,Cartão de crédito,2,5.0
+972,2027-08-30,Casa,65.71,Sim,Pix,2,39.1
+973,2027-08-31,Casa,50.58,Não,Cartão de débito,1,22.7
+974,2027-09-01,Casa,88.27,Não,Pix,3,33.3
+975,2027-09-02,Beleza,301.86,Sim,Boleto,2,32.8
+976,2027-09-03,Beleza,94.2,Não,Cartão de débito,3,40.2
+977,2027-09-04,Casa,36.87,Não,Boleto,4,31.6
+978,2027-09-05,Roupas,121.01,Não,Cartão de débito,5,23.4
+979,2027-09-06,Alimentos,93.39,Não,Cartão de crédito,4,17.2
+980,2027-09-07,Alimentos,246.96,Não,Boleto,5,27.2
+981,2027-09-08,Alimentos,290.02,Sim,Pix,5,14.3
+982,2027-09-09,Beleza,102.34,Não,Cartão de crédito,2,25.0
+983,2027-09-10,Beleza,155.73,Sim,Pix,5,27.7
+984,2027-09-11,Roupas,163.42,Não,Cartão de débito,3,24.5
+985,2027-09-12,Alimentos,129.4,Não,Cartão de débito,4,30.3
+986,2027-09-13,Alimentos,115.39,Sim,Pix,3,28.1
+987,2027-09-14,Casa,71.21,Sim,Pix,5,27.4
+988,2027-09-15,Beleza,32.26,Não,Cartão de crédito,3,10.6
+989,2027-09-16,Alimentos,70.93,Sim,Pix,3,19.6
+990,2027-09-17,Roupas,126.64,Não,Boleto,5,35.1
+991,2027-09-18,Roupas,46.54,Sim,Boleto,1,36.4
+992,2027-09-19,Alimentos,150.98,Sim,Pix,4,15.3
+993,2027-09-20,Beleza,139.08,Não,Boleto,5,23.5
+994,2027-09-21,Roupas,93.49,Não,Pix,5,38.6
+995,2027-09-22,Casa,112.36,Não,Cartão de crédito,5,24.3
+996,2027-09-23,Roupas,52.88,Sim,Boleto,5,29.1
+997,2027-09-24,Eletrônicos,213.2,Não,Boleto,2,41.5
+998,2027-09-25,Eletrônicos,211.16,Não,Pix,5,27.1
+999,2027-09-26,Beleza,59.84,Não,Boleto,4,26.0
+1000,2027-09-27,Alimentos,61.08,Não,Cartão de débito,4,28.7
